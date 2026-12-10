@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme{--color-fire:#FF5A00;--color-sun:#FFD500;--color-jet:#080808;--color-lime:#B6FF00;--font-display:Anton,Impact,sans-serif;--font-sans:Manrope,system-ui,sans-serif}
+body{background:var(--color-jet);color:#fff;font-family:var(--font-sans);overflow-x:hidden}
+h1,h2{font-family:var(--font-display);line-height:.95;font-weight:400}
+.glass{background:rgb(255 255 255/.07);border:1px solid rgb(255 255 255/.16);backdrop-filter:blur(16px)}
+.btn{display:inline-block;border-radius:999px;padding:1rem 2rem;font-weight:800;background:var(--color-lime);color:var(--color-jet);transition:transform .25s}
+.btn:hover{transform:scale(1.05)}
